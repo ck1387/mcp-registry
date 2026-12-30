@@ -1,0 +1,23 @@
+name: luroa
+image: mcp/luroa
+type: server
+meta:
+  category: ai
+  tags:
+    - ai-video
+    - ai-image
+    - media
+    - luroa
+about:
+  title: Luroa AI Studio
+  description: Unlimited AI video & image generator on paid plans: print-sharp pictures and videos that come back with their own sound, and no counter ticking while you work.
+  icon: https://luroa.ai/icon.png
+source:
+  project: https://github.com/ck1387/luroa-studio-api-mcp
+  commit: f2c9fcd5a5363656a7e0db35c4550479b069fefe
+config:
+  description: Configure your personal Luroa API key (from https://luroa.ai/settings/apikeys) to access all 9 production image and native-audio video tools.
+  secrets:
+    - name: luroa.api_key
+      env: LUROA_API_KEY
+      example: sk-your-luroa-api-key
